@@ -1371,7 +1371,26 @@ for all builder settings, hooks, Netplan, systemd, and Guacamole options.
 | ROS 2 documentation | [docs.ros.org](https://docs.ros.org/en/jazzy/) |
 | MoveIt 2 | [moveit.ros.org](https://moveit.ros.org/) |
 | Rigol DS1052E | [rigol.eu](https://www.rigol.eu/products/oscilloscopes/ds1000e/) |
+# Research for CamVision using YOLO
 
+**Compiled by:** Patrick
+
+## Research Papers & Articles
+
+1. **[Real-Time Object Detection for Robotic Arm Applications](https://github.com/priyanshu4999/realtime-object-detection-for-robotic-arm-applications)**  
+   *GitHub Repository*
+
+2. **[YOLO Object Detection – Research Paper](https://arxiv.org/pdf/2603.27029)**  
+   *arXiv Research Paper*
+
+3. **[YOLO-Based Object and Keypoint Detection for Autonomous Traffic Cone Placement and Retrieval for Industrial Robots](https://www.mdpi.com/2076-3417/15/19/10845)**  
+   *Applied Sciences – 2025*
+
+4. **[RealMan – YOLOv8 Visual Recognition](https://github.com/RealManRobot/YOLOv8-Visual-Recognition)**  
+   *GitHub Repository*
+
+5. **[Building a Vision-Controlled Robotic Arm with Arduino and YOLOv3](https://medium.com/@amrogamaraldwlah/building-a-vision-controlled-robotic-arm-with-arduino-and-yolov3-a81426dfbc5f)**  
+   *Medium Article*
 ---
 
 *Project documentation · [HASE-HGV/Roboterarm-HASE](https://github.com/HASE-HGV/Roboterarm-HASE) · [Open an issue](https://github.com/HASE-HGV/Roboterarm-HASE/issues)*
