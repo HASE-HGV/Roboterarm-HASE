@@ -6,6 +6,7 @@ use std::num::ParseIntError;
 
 pub(crate) struct Data {
     pub ip: String,
+    pub port: u16,
     pub mode: u8,
 }
 
@@ -103,5 +104,7 @@ pub(crate) fn pull_connection_data() -> Result<Data, AppError> {
     gap();
     let mode = parse_mode(&input()?)?;
 
-    Ok(Data { ip, mode })
+    let port = 8080;
+
+    Ok(Data { ip, mode, port })
 }
