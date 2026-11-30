@@ -7,6 +7,7 @@
 *.log
 .directory
 .vscode
+*.DS_Store
 
 
 
