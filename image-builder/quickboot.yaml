@@ -1,23 +1,26 @@
+# Minimal boot image for Pi 4 (~8 s boot target).
+# Hosts Guacamole (web_port 2000, LAN) and the robot site (rustctl --site,
+# embedded page on 127.0.0.1:8080, reachable via a Guacamole/SSH session).
+# Everything non-essential is pruned or disabled. Docker + Guacamole remain the
+# dominant boot cost and cannot be avoided if Guacamole runs on the Pi.
 architecture: auto
 hostname: robo
 
 image:
   max_size_gb: 16
-  reserve_gb: 2
+  reserve_gb: 1
 
 packages:
   update: true
   prune: true
   keep:
     - systemd
+    - systemd-sysv
     - coreutils
     - bash
+    - openssh-server
     - sudo
-    - openssh-server 
-    - linux 
-  extra:
-    - cargo
-    - git
+  extra: []
 
 rustctl:
   enabled: true
@@ -39,6 +42,10 @@ systemd:
     - source: ./examples/systemd/rustctl.service
       destination: /etc/systemd/system/rustctl.service
       enabled: true
+    - name: bluetooth.service
+      state: disabled
+    - name: avahi-daemon.service
+      state: disabled
 
 hooks:
   mode: container
@@ -50,10 +57,10 @@ test:
 
 guacamole:
   enabled: true
-  username: robo
-  password: guacamole
+  username: root
+  password: root
   ssh_host: host.docker.internal
   ssh_port: 22
   web_port: 2000
   bind_address: 127.0.0.1
-  target_bind_address: 127.0.0.1
+  target_bind_address: 0.0.0.0
