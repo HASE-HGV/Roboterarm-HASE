@@ -1372,6 +1372,40 @@ for all builder settings, hooks, Netplan, systemd, and Guacamole options.
 | MoveIt 2 | [moveit.ros.org](https://moveit.ros.org/) |
 | Rigol DS1052E | [rigol.eu](https://www.rigol.eu/products/oscilloscopes/ds1000e/) |
 
+# Research for CamVision using YOLO
+
+**Compiled by:** Patrick
+
+## Research Papers & Articles
+
+1. **[Real-Time Object Detection for Robotic Arm Applications](https://github.com/priyanshu4999/realtime-object-detection-for-robotic-arm-applications)**  
+   *GitHub Repository*
+
+2. **[YOLO Object Detection – Research Paper](https://arxiv.org/pdf/2603.27029)**  
+   *arXiv Research Paper*
+
+3. **[YOLO-Based Object and Keypoint Detection for Autonomous Traffic Cone Placement and Retrieval for Industrial Robots](https://www.mdpi.com/2076-3417/15/19/10845)**  
+   *Applied Sciences – 2025*
+
+4. **[RealMan – YOLOv8 Visual Recognition](https://github.com/RealManRobot/YOLOv8-Visual-Recognition)**  
+   *GitHub Repository*
+
+5. **[Building a Vision-Controlled Robotic Arm with Arduino and YOLOv3](https://medium.com/@amrogamaraldwlah/building-a-vision-controlled-robotic-arm-with-arduino-and-yolov3-a81426dfbc5f)**  
+   *Medium Article*
+
+## Why We Use YOLO
+
+We chose **YOLO (You Only Look Once)** because it enables fast, real-time object detection with high accuracy. Unlike traditional image-processing methods or slower detection models, YOLO can identify and locate objects in a single pass, making it ideal for robotic arm applications that require quick reactions and precise positioning.
+
+Its advantages include:
+- **Real-time performance:** Fast detection with low latency.
+- **High accuracy:** Reliable object recognition and localization.
+- **Efficiency:** Low computational requirements compared to many alternative approaches.
+- **Easy integration:** Compatible with Python, OpenCV and robotic control systems.
+- **Keypoint detection:** Supports precise object positioning for robotic grasping.
+
+**In short:** YOLO offers the best balance of speed, accuracy and computational efficiency for our real-time robotic arm application.
+
 ---
 
 *Project documentation · [HASE-HGV/Roboterarm-HASE](https://github.com/HASE-HGV/Roboterarm-HASE) · [Open an issue](https://github.com/HASE-HGV/Roboterarm-HASE/issues)*
