@@ -4,19 +4,9 @@ mod utils;
 
 use std::process::ExitCode;
 
-use traffic_handler::{
-    configure_connection, 
-    connect, 
-    run_get, 
-    run_post
-};
+use traffic_handler::{configure_connection, connect, run_get, run_post};
 
-use utils::{
-    AppError, 
-    gap, 
-    input, 
-    pull_connection_data
-};
+use utils::{AppError, gap, input, pull_connection_data};
 
 fn run() -> Result<(), AppError> {
     let ip_config = pull_connection_data()?;
@@ -38,10 +28,10 @@ fn run() -> Result<(), AppError> {
                 break;
             }
             "GET" => {
-                run_get()?;
+                run_get(&ip_config)?;
             }
             "POST" => {
-                run_post()?;
+                run_post(&ip_config, ip_config.mode)?;
             }
             _ => {
                 return Err(AppError::InvalidRange);

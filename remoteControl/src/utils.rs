@@ -16,6 +16,7 @@ pub(crate) enum AppError {
     InvalidIp(AddrParseError),
     InvalidMode(ParseIntError),
     InvalidRange,
+    InvalidValue(String),
 }
 
 impl fmt::Display for AppError {
@@ -25,6 +26,7 @@ impl fmt::Display for AppError {
             Self::InvalidIp(err) => write!(f, "invalid IP address: {err}"),
             Self::InvalidMode(err) => write!(f, "invalid mode input: {err}"),
             Self::InvalidRange => write!(f, "invalid mode: expected 1 (raw) or 2 (ik)"),
+            Self::InvalidValue(message) => write!(f, "invalid input: {message}"),
         }
     }
 }
@@ -35,7 +37,7 @@ impl Error for AppError {
             Self::Io(err) => Some(err),
             Self::InvalidIp(err) => Some(err),
             Self::InvalidMode(err) => Some(err),
-            Self::InvalidRange => None,
+            Self::InvalidRange | Self::InvalidValue(_) => None,
         }
     }
 }
