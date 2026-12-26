@@ -66,7 +66,7 @@ pub(crate) fn api_help() -> String {
     )
 }
 
-fn get_last_data() -> Result<Vec<f64>, String> {
+fn get_commanded_pose() -> Result<Vec<f64>, String> {
     todo!("not yet implemented");
 }
 
