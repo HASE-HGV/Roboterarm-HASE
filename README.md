@@ -1136,7 +1136,7 @@ cargo llvm-cov --html --open
 <!-- COVERAGE-START -->
 | File | Lines | Functions | Regions |
 |---|---:|---:|---:|
-| `rustctl/src/api.rs` | 97.5% | 100.0% | 92.5% |
+| `rustctl/src/api.rs` | 96.7% | 96.6% | 92.0% |
 | `rustctl/src/bresenham.rs` | 100.0% | 100.0% | 100.0% |
 | `rustctl/src/cli.rs` | 88.8% | 100.0% | 87.1% |
 | `rustctl/src/config.rs` | 83.7% | 79.3% | 80.9% |
@@ -1153,9 +1153,9 @@ cargo llvm-cov --html --open
 
 **Overall:**
 
-- Lines: **83.9%**
-- Functions: **85.1%**
-- Regions: **81.5%**
+- Lines: **83.8%**
+- Functions: **84.8%**
+- Regions: **81.4%**
 <!-- COVERAGE-END -->
 
 The table is generated from the latest successful coverage workflow run on
