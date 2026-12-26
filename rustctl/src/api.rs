@@ -66,6 +66,10 @@ pub(crate) fn api_help() -> String {
     )
 }
 
+fn get_last_data() -> Result<ApiCommand, String> {
+    todo!("not yet implemented");
+}
+
 fn start_position(request: &ApiRequest) -> Result<StartPosition, String> {
     let present = [
         request.start_base_deg,
